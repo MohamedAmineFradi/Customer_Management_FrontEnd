@@ -1,0 +1,149 @@
+/* Header styles */
+header {
+  background-color: orange;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+/* Container styles */
+.container {
+  display: flex;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Sidebar styles */
+.side-bar {
+  width: 200px;
+  background-color: #ffd699;
+  padding: 1rem;
+  border-right: 1px solid #ffb366;
+}
+
+.side-bar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.side-bar ul li {
+  margin-bottom: 0.5rem;
+}
+
+.side-bar ul li a {
+  color: #333;
+  text-decoration: none;
+  display: block;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.side-bar ul li a:hover {
+  background-color: #ffb366;
+}
+
+/* Main content styles */
+.main-content {
+  flex: 1;
+  padding: 0 1rem;
+}
+
+/* Form styles */
+form {
+  margin-bottom: 2rem;
+}
+
+form label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+form input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ffb366;
+  border-radius: 4px;
+}
+
+form button {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #ffb366;
+}
+
+/* Search container styles */
+.search-container {
+  margin-bottom: 2rem;
+}
+
+.search-container label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ffb366;
+  border-radius: 4px;
+}
+
+.search-container input[type="button"] {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.search-container input[type="button"]:hover {
+  background-color: #ffb366;
+}
+
+/* Customer list styles */
+.customer-list {
+  margin-bottom: 2rem;
+}
+
+.customer-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.customer-list ul li {
+  padding: 0.5rem;
+  border-bottom: 1px solid #ffb366;
+}
+
+/* Error message styles */
+#errorMessageContainer {
+  color: red;
+  margin-bottom: 2rem;
+}
+
+/* Footer styles */
+footer {
+  background-color: orange;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Customer Management</title>
+</head>
+<body>
+  <header>
+    <h1>Customer Management</h1>
+  </header>
+
+  <div class="container">
+    <div class="side-bar">
+      <ul>
+        <li><a href="#AddCustomer">Add Customer</a></li>
+        <li><a href="#ModifyCustomer">Modify Customer</a></li>
+        <li><a href="#AllCustomers">All Customers</a></li>
+        <li><a href="#SearchCustomer">Search Customer</a></li>
+        <li><a href="#DeleteCustomer">Delete Customer</a></li>
+      </ul>
+    </div>
+
+    <div class="main-content">
+      <h1><a id="SearchCustomer">Search Customer</a></h1>
+      <div class="search-container">
+        <label for="searchIdInput">Search Customer:</label>
+        <input type="text" id="searchIdInput" name="searchInput" [(ngModel)]="searchID" placeholder="Enter id">
+        <input type="text" id="searchFirstNameInput" name="searchInput" [(ngModel)]="searchFirstName" placeholder="Enter First Name">
+        <input type="text" id="searchLastNameInput" name="searchInput" [(ngModel)]="searchLastName" placeholder="Enter Last Name">
+        <input type="text" id="searchEmailInput" name="searchInput" [(ngModel)]="searchEmail" placeholder="Enter Email">
+        <input type="button" value="Search" (click)="searchCustomers()">
+      </div>
+
+      <h1><a id="AddCustomer">Add Customer</a></h1>
+      <form #customerPost="ngForm" (ngSubmit)="save(customerPost.value)">
+        <label for="id">ID:</label>
+        <input type="text" id="id" name="id" ngModel pattern="[0-9]+" required title="Please enter a numeric value">
+
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName" ngModel required>
+
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="lastName" ngModel required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" ngModel pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" required title="Please enter a valid email address">
+
+        <button type="submit">Add</button>
+      </form>
+
+      <h1><a id="ModifyCustomer">Modify Customer</a></h1>
+      <p>Modify customer details here.</p>
+
+      <h1><a id="AllCustomers">All Customers</a></h1>
+      <div class="customer-list">
+        <ul>
+          <li *ngFor="let customer of customers">
+            {{ customer.firstName }} {{ customer.lastName }} - {{ customer.email }}
+          </li>
+        </ul>
+      </div>
+
+      <h1><a id="DeleteCustomer">Delete Customer</a></h1>
+      <p>Delete customer details here.</p>
+
+      <div id="errorMessageContainer">
+        <ul>
+          <li *ngIf="err">
+            {{ err.message }} - {{ err.code }}
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2023 BillCom Consulting. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,34 @@
+# Angular/Node project ignores
+node_modules/
+dist/
+tmp/
+out-tsc/
+bazel-out/
+.angular/cache/
+.sass-cache/
+coverage/
+.nyc_output/
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.sublime-project
+*.sublime-workspace
+# VS Code - keep recommended settings files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+# System files
+.DS_Store
+Thumbs.db
+# Environment files
+.env
+.env.*.local

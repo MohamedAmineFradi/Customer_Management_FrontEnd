@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Delete Customer</title>
+</head>
+<body>
+  <div class="header">
+    <h2>Delete Customer</h2>
+  </div>
+
+  <div class="container">
+    <form [formGroup]="deleteForm" (ngSubmit)="onSubmit()" class="form">
+      <div class="form-group">
+        <label for="customerId">Customer ID</label>
+        <input
+          type="number"
+          id="customerId"
+          formControlName="customerId"
+          class="form-control"
+          [class.is-invalid]="deleteForm.get('customerId')?.invalid && deleteForm.get('customerId')?.touched"
+        >
+        <div class="error-message" *ngIf="deleteForm.get('customerId')?.invalid && deleteForm.get('customerId')?.touched">
+          Please enter a valid customer ID
+        </div>
+      </div>
+
+      <div class="error-message" *ngIf="errorMessage">
+        {{ errorMessage }}
+      </div>
+
+      <div class="success-message" *ngIf="successMessage">
+        {{ successMessage }}
+      </div>
+
+      <div class="button-group">
+        <button type="submit" [disabled]="deleteForm.invalid" class="btn btn-danger">Delete Customer</button>
+        <button type="button" (click)="router.navigate(['/customers'])" class="btn btn-secondary">Cancel</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2024 Customer Management System</p>
+  </div>
+</body>
+</html> 

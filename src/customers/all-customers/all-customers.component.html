@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>All Customers</title>
+</head>
+<body>
+  <header>
+    <h1>All Customers</h1>
+  </header>
+
+  <div class="container">
+    <div class="customer-list">
+      <ul>
+        <li *ngFor="let customer of customers">
+          {{ customer.firstName }} {{ customer.lastName }} - {{ customer.email }}
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2023 BillCom Consulting. All rights reserved.</p>
+  </footer>
+</body>
+</html> 
